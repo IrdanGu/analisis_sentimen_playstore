@@ -1,0 +1,30 @@
+{
+  "app_id": "com.tokopedia.tkpd",
+  "lang": "id",
+  "country": "id",
+  "jumlah_data_mentah": 300,
+  "jumlah_data_final": 180,
+  "distribusi_label": {
+    "sebelum_dedup": {
+      "negatif": 148,
+      "netral": 16,
+      "positif": 134
+    },
+    "setelah_dedup": {
+      "negatif": 140,
+      "netral": 16,
+      "positif": 108
+    },
+    "target_sampling": {
+      "negatif": 82,
+      "netral": 16,
+      "positif": 82
+    },
+    "dataset_final": {
+      "negatif": 82,
+      "netral": 16,
+      "positif": 82
+    }
+  },
+  "needs_class_weight": true
+}

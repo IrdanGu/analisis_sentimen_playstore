@@ -1,0 +1,39 @@
+{
+  "best_experiment": "exp3_cnn_bilstm_80_20",
+  "display_name": "Eksperimen 3 - CNN + BiLSTM 80/20",
+  "model_variant": "cnn_bilstm",
+  "max_len": 80,
+  "max_vocab": 20000,
+  "embedding_dim": 128,
+  "labels": [
+    "negatif",
+    "netral",
+    "positif"
+  ],
+  "metrics": {
+    "name": "exp3_cnn_bilstm_80_20",
+    "display_name": "Eksperimen 3 - CNN + BiLSTM 80/20",
+    "model_variant": "cnn_bilstm",
+    "split_train_test": "80/20",
+    "train_size": 16251,
+    "train_size_after_sampling": 16251,
+    "validation_size": 1806,
+    "test_size": 4515,
+    "train_accuracy": 0.88542240858078,
+    "validation_accuracy": 0.8449612259864807,
+    "test_accuracy": 0.8425249457359314,
+    "train_loss": 0.34346824884414673,
+    "validation_loss": 0.45748481154441833,
+    "test_loss": 0.4672136604785919,
+    "macro_f1": 0.5661829025176579,
+    "accuracy_gap": 0.04289746284484863,
+    "class_weight_used": false,
+    "imbalance_ratio": 14.766457680250785,
+    "overfit_flag": false,
+    "loss_name": "cross_entropy",
+    "oversample_target_ratio": 0.0,
+    "history_plot": "outputs/experiments/exp3_cnn_bilstm_80_20_history.png",
+    "report_path": "outputs/experiments/exp3_cnn_bilstm_80_20_classification_report.txt",
+    "config_path": "outputs/experiments/exp3_cnn_bilstm_80_20_config.json"
+  }
+}

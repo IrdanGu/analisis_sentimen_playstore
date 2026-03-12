@@ -1,0 +1,51 @@
+{
+  "app_id": "com.tokopedia.tkpd",
+  "lang": "id",
+  "country": "id",
+  "jumlah_data_mentah": 30000,
+  "jumlah_data_dedup": 23174,
+  "jumlah_data_final": 10000,
+  "distribusi_label": {
+    "berdasarkan_rating_sebelum_dedup": {
+      "negatif": 12908,
+      "netral": 1608,
+      "positif": 15232
+    },
+    "berdasarkan_rating_setelah_dedup": {
+      "negatif": 12606,
+      "netral": 1499,
+      "positif": 9069
+    },
+    "setelah_refinement_dedup": {
+      "negatif": 13200,
+      "netral": 903,
+      "positif": 9071
+    },
+    "perubahan_label": {
+      "jumlah_diubah": 596,
+      "distribusi_label_baru": {
+        "negatif": 594,
+        "netral": 0,
+        "positif": 2
+      },
+      "distribusi_alasan": {
+        "rating_non_3": 21675,
+        "rating3_default": 849,
+        "rating3_negative_text_signal": 594,
+        "rating3_mixed_text_signal": 54,
+        "rating3_positive_text_signal": 2
+      }
+    },
+    "target_sampling": {
+      "negatif": 4549,
+      "netral": 903,
+      "positif": 4548
+    },
+    "dataset_final": {
+      "negatif": 4549,
+      "netral": 903,
+      "positif": 4548
+    }
+  },
+  "needs_class_weight": true
+}
